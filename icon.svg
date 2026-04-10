@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="80" fill="#1a1a2e"/>
+
+  <!-- Chart bars (bottom) -->
+  <rect x="60" y="340" width="60" height="100" rx="6" fill="#4a9eff" opacity="0.5"/>
+  <rect x="140" y="290" width="60" height="150" rx="6" fill="#4a9eff" opacity="0.65"/>
+  <rect x="220" y="240" width="60" height="200" rx="6" fill="#4a9eff" opacity="0.8"/>
+  <rect x="300" y="200" width="60" height="240" rx="6" fill="#4a9eff"/>
+  <rect x="380" y="160" width="60" height="280" rx="6" fill="#4a9eff"/>
+
+  <!-- Trend line over bars -->
+  <polyline
+    points="90,330 170,278 250,228 330,188 410,148"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+
+  <!-- Dot at end of trend line -->
+  <circle cx="410" cy="148" r="14" fill="#ffffff"/>
+
+  <!-- Running figure (top left) -->
+  <!-- Head -->
+  <circle cx="100" cy="90" r="28" fill="#ffffff"/>
+  <!-- Body -->
+  <line x1="100" y1="118" x2="100" y2="185" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+  <!-- Left arm (back, reaching forward) -->
+  <line x1="100" y1="138" x2="60" y2="168" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  <!-- Right arm (forward) -->
+  <line x1="100" y1="138" x2="145" y2="115" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  <!-- Left leg (back, extended) -->
+  <line x1="100" y1="185" x2="65" y2="230" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  <line x1="65" y1="230" x2="40" y2="222" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  <!-- Right leg (forward, bent) -->
+  <line x1="100" y1="185" x2="135" y2="220" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  <line x1="135" y1="220" x2="155" y2="245" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+</svg>

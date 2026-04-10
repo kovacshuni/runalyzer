@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX `oauth_tokens_athlete_id_unique` ON `oauth_tokens` (`athlete_id`);

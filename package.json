@@ -1,0 +1,48 @@
+{
+  "name": "runalyzer",
+  "version": "0.1.0",
+  "description": "Personal running coach powered by Gemini and Strava",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/scripts/setup.ts && tsx src/index.ts",
+    "dev": "tsx src/scripts/setup.ts && concurrently -n server,client -c cyan,magenta \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "tsx watch src/server.ts",
+    "dev:client": "vite",
+    "build:client": "vite build",
+    "serve": "tsx src/server.ts",
+    "auth": "tsx src/scripts/auth.ts",
+    "sync": "tsx src/scripts/sync.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio",
+    "models": "tsx src/scripts/list-models.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "better-sqlite3": "^11.8.2",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.7",
+    "drizzle-orm": "^0.38.4",
+    "express": "^5.2.1",
+    "open": "^10.1.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-markdown": "^10.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "concurrently": "^9.2.1",
+    "drizzle-kit": "^0.30.5",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^8.0.8"
+  }
+}
